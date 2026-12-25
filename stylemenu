@@ -1,0 +1,332 @@
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    min-height: 100vh;
+    padding: 30px 20px 110px;
+    background:
+        linear-gradient(rgba(25, 20, 15, 0.65), rgba(25, 20, 15, 0.65)),
+        url('picture/main.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #292929;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    position: sticky;
+    top: 15px;
+    z-index: 100;
+    width: fit-content;
+    margin: 0 auto 40px;
+    padding: 12px 30px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 50px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+}
+
+.navbar button {
+    background: transparent;
+    color: #333;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.navbar button:hover {
+    background: #ed7627;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* SECTION */
+section {
+    max-width: 1200px;
+    margin: 0 auto 55px;
+    scroll-margin-top: 100px;
+}
+
+section h2 {
+    display: table;
+    color: white;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0 auto 25px;
+    padding: 10px 30px;
+    background: rgba(237, 118, 39, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* FOOD & DRINK MENU */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin: 20px auto;
+}
+
+/* FOOD CARD */
+.item {
+    text-align: center;
+    padding: 15px;
+    background: rgba(255,255,255,0.97);
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+    transition: all 0.3s ease;
+}
+
+.item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* FOOD IMAGE */
+.item img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 13px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.item:hover img {
+    transform: scale(1.03);
+}
+
+/* FOOD NAME */
+.item p:first-of-type {
+    color: #292929;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+/* FOOD PRICE */
+.item p:nth-of-type(2) {
+    color: #ed7627;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* ADD BUTTON */
+.item button {
+    width: 100%;
+    background: #ed7627;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.item button:hover {
+    background: #cf5e16;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(237,118,39,0.3);
+}
+
+.item button:active {
+    transform: scale(0.97);
+}
+
+/* FOOTER */
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(35, 30, 25, 0.96);
+    padding: 15px 20px;
+    text-align: center;
+    z-index: 100;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+/* VIEW ORDER BUTTON */
+.view-order {
+    background: #ed7627;
+    color: white;
+    padding: 13px 45px;
+    border: none;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.view-order:hover {
+    background: #ff9147;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(237,118,39,0.4);
+}
+
+/* VIDEO MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.95);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal video {
+    width: 90%;
+    max-width: 900px;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.close:hover {
+    color: #ed7627;
+    transform: rotate(90deg);
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .menu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .item img {
+        height: 190px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 550px) {
+    body {
+        padding: 20px 12px 100px;
+        background-attachment: scroll;
+    }
+
+    .navbar {
+        top: 10px;
+        padding: 8px 12px;
+        margin-bottom: 30px;
+    }
+
+    .navbar ul {
+        gap: 5px;
+    }
+
+    .navbar button {
+        padding: 10px 22px;
+        font-size: 13px;
+    }
+
+    section h2 {
+        font-size: 25px;
+        padding: 10px 25px;
+    }
+
+    .menu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .item {
+        padding: 9px;
+        border-radius: 13px;
+    }
+
+    .item img {
+        height: 130px;
+        border-radius: 9px;
+        margin-bottom: 8px;
+    }
+
+    .item p:first-of-type {
+        font-size: 13px;
+    }
+
+    .item p:nth-of-type(2) {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .item button {
+        padding: 10px 5px;
+        font-size: 12px;
+    }
+
+    .footer {
+        padding: 12px;
+    }
+
+    .view-order {
+        width: 90%;
+        padding: 12px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 350px) {
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+    .item img {
+        height: 200px;
+    }
+}
