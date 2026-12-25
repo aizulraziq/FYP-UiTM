@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dapur Kita | Food Ordering</title>
+    <link rel="stylesheet" href="stylemenu.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">🍽️ Dapur Kita</a>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#food">Food</a>
+        <a href="#drinks">Drinks</a>
+    </nav>
+
+    <button class="cart-btn" onclick="openCart()">
+        🛒 Cart <span id="cartCount">0</span>
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tagline">FRESH • DELICIOUS • MADE WITH LOVE</span>
+        <h1>Good Food.<br><span>Good Mood.</span></h1>
+        <p>Enjoy your favourite meals and refreshing drinks.
+           Order easily and pay when your food arrives.</p>
+        <a href="#food" class="hero-btn">Explore Menu →</a>
+    </div>
+</section>
+
+<main class="container">
+
+    <section id="food" class="menu-section">
+        <div class="section-title">
+            <div>
+                <span class="subtitle">OUR MENU</span>
+                <h2>Delicious Food 🍛</h2>
+                <p>Freshly prepared, just for you.</p>
+            </div>
+        </div>
+
+        <div class="menu">
+
+            <article class="item">
+                <img src="picture/nasikukus.jpeg" alt="Nasi Kukus">
+                <div class="item-info">
+                    <h3>Nasi Kukus</h3>
+                    <p class="description">Steamed rice with delicious side dishes.</p>
+                    <div class="item-bottom">
+                        <strong>RM7.00</strong>
+                        <button onclick="addToCart(1)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="picture/nasikerabu.jpeg" alt="Nasi Kerabu">
+                <div class="item-info">
+                    <h3>Nasi Kerabu</h3>
+                    <p class="description">Traditional Malaysian blue rice.</p>
+                    <div class="item-bottom">
+                        <strong>RM8.00</strong>
+                        <button onclick="addToCart(2)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="picture/cc.jpeg" alt="Chicken Chop">
+                <div class="item-info">
+                    <h3>Chicken Chop</h3>
+                    <p class="description">Juicy chicken served with sauce.</p>
+                    <div class="item-bottom">
+                        <strong>RM12.00</strong>
+                        <button onclick="addToCart(3)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="picture/meatball.jpeg" alt="Meatball">
+                <div class="item-info">
+                    <h3>Meatball</h3>
+                    <p class="description">Tender meatballs with savoury sauce.</p>
+                    <div class="item-bottom">
+                        <strong>RM8.00</strong>
+                        <button onclick="addToCart(4)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="picture/lekor.jpeg" alt="Keropok Lekor">
+                <div class="item-info">
+                    <h3>Keropok Lekor</h3>
+                    <p class="description">Crispy traditional fish snack.</p>
+                    <div class="item-bottom">
+                        <strong>RM5.00</strong>
+                        <button onclick="addToCart(5)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="picture/meecelup.jpeg" alt="Mee Celup">
+                <div class="item-info">
+                    <h3>Mee Celup</h3>
+                    <p class="description">Authentic Thai-style noodle soup.</p>
+                    <div class="item-bottom">
+                        <strong>RM7.00</strong>
+                        <button onclick="addToCart(6)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="drinks" class="menu-section">
+        <div class="section-title">
+            <div>
+                <span class="subtitle">REFRESH YOUR DAY</span>
+                <h2>Refreshing Drinks 🥤</h2>
+                <p>Perfect drinks to complete your meal.</p>
+            </div>
+        </div>
+
+        <div class="menu">
+
+            <article class="item">
+                <img src="picture/milo ais.jpg" alt="Milo Ais">
+                <div class="item-info">
+                    <h3>Milo Ais</h3>
+                    <p class="description">Rich chocolate malt iced drink.</p>
+                    <div class="item-bottom">
+                        <strong>RM3.50</strong>
+                        <button onclick="addToCart(7)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="picture/horlick ais.jpg" alt="Horlick Ais">
+                <div class="item-info">
+                    <h3>Horlick Ais</h3>
+                    <p class="description">Creamy and refreshing malt drink.</p>
+                    <div class="item-bottom">
+                        <strong>RM3.50</strong>
+                        <button onclick="addToCart(8)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="picture/nescafe.jpg" alt="Nescafe Ais">
+                <div class="item-info">
+                    <h3>Nescafe Ais</h3>
+                    <p class="description">Chilled coffee with milk.</p>
+                    <div class="item-bottom">
+                        <strong>RM3.50</strong>
+                        <button onclick="addToCart(9)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="picture/teh ais.jpg" alt="Teh Ais">
+                <div class="item-info">
+                    <h3>Teh Ais</h3>
+                    <p class="description">Classic Malaysian iced milk tea.</p>
+                    <div class="item-bottom">
+                        <strong>RM3.00</strong>
+                        <button onclick="addToCart(10)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="picture/teh o ais.jpg" alt="Teh O Ais">
+                <div class="item-info">
+                    <h3>Teh O Ais</h3>
+                    <p class="description">Refreshing iced black tea.</p>
+                    <div class="item-bottom">
+                        <strong>RM2.00</strong>
+                        <button onclick="addToCart(11)">+ Add</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- CART -->
+<div class="overlay" id="cartOverlay" onclick="closeCart()"></div>
+
+<aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+        <h2>🛒 Your Cart</h2>
+        <button class="close-btn" onclick="closeCart()">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+        <p class="empty-cart">Your cart is empty.</p>
+    </div>
+
+    <div class="cart-footer">
+        <div class="total">
+            <span>Total</span>
+            <strong id="cartTotal">RM0.00</strong>
+        </div>
+        <button class="checkout-btn" id="checkoutBtn" onclick="openCheckout()">
+            Proceed to Checkout →
+        </button>
+    </div>
+</aside>
+
+<!-- CHECKOUT -->
+<div class="modal" id="checkoutModal">
+    <div class="modal-content">
+        <button class="close-btn modal-close" onclick="closeCheckout()">✕</button>
+        <span class="subtitle">ALMOST DONE</span>
+        <h2>Customer Details</h2>
+
+        <form id="orderForm">
+            <label>Full Name</label>
+            <input type="text" id="customerName" required placeholder="Enter your name">
+
+            <label>Phone Number</label>
+            <input type="tel" id="customerPhone" required placeholder="0123456789">
+
+            <label>Delivery Address</label>
+            <textarea id="customerAddress" required placeholder="Enter delivery address"></textarea>
+
+            <div class="payment">
+                💵 Cash on Delivery
+                <small>Pay when your order arrives.</small>
+            </div>
+
+            <div class="total">
+                <span>Order Total</span>
+                <strong id="checkoutTotal">RM0.00</strong>
+            </div>
+
+            <button type="submit" class="checkout-btn">Place Order</button>
+        </form>
+    </div>
+</div>
+
+<!-- ORDER SUCCESS -->
+<div class="modal" id="successModal">
+    <div class="modal-content success-content">
+        <div class="success-icon">✓</div>
+        <h2>Order Successful!</h2>
+        <p>Thank you for ordering with us.</p>
+        <p>Your Order ID:</p>
+        <h3 id="orderID"></h3>
+        <p>Payment: Cash on Delivery</p>
+        <button class="checkout-btn" onclick="finishOrder()">Continue Shopping</button>
+    </div>
+</div>
+
+<footer>
+    <h3>🍽️ Dapur Kita</h3>
+    <p>Good Food. Good Mood.</p>
+    <small>© 2026 Dapur Kita. All rights reserved.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
